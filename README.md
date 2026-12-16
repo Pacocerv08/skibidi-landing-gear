@@ -4,7 +4,9 @@ Simulación de la retracción de un tren de nariz, de 0° a 90°, a partir de un
 
 Proyecto semestral de Design of Robot Mechanics, ITAM, 2026.
 
-**Equipo:** _por completar_
+**Equipo:** Francisco Emilio Cervantes Silva, Diego Angel Ferreira Azuara y Eduardo Hiroki Yamada Ortiz
+
+**Modelo CAD:** [ensamble en Onshape](https://cad.onshape.com/documents/942a6ab45eebb9bfdec8c54c/w/c19aa3c817d8fa9a67e97baa/e/9bda9da6ea698f7020883fdb), de solo lectura y sin necesidad de cuenta
 
 ![Retracción del tren de nariz](resultados/retraccion.gif)
 
@@ -43,6 +45,11 @@ Requiere MATLAB R2026b con Simulink, Simscape y Simscape Multibody.
 | `calibrar_perfil.m`, `calibrar_fuerza.m` | Movimiento de entrada y fuerza del actuador |
 | `simular_tren.m`, `graficar_tren.m`, `animar_tren.m` | Resultados, gráficas y videos |
 | `resultados/` | Tablas CSV, gráficas, diagramas y videos |
+| `geogebra/Tren_de_aterrizaje.ggb` | Modelo paramétrico para la síntesis dimensional |
+| `geogebra/pruebas/` | Capturas de las pruebas de longitudes, del seguro y de los recorridos |
+| `cinematica/` | Deducción a mano del lazo T–A–K–L. Es la versión original; el reporte corrige signos y redondeos |
+| `planos/` | Planos v3 de las 17 piezas |
+| `onshape/` | Imagen del ensamble con la pata a 0° |
 | [Documentación](Tren%20de%20nariz%20propuesta%20de%20simulaci%C3%B3n%20en%20Simulink.md) | Explicación completa y bitácora de IA |
 
 ## Correcciones a la importación
@@ -60,4 +67,4 @@ Requiere MATLAB R2026b con Simulink, Simscape y Simscape Multibody.
 
 ## Uso de IA
 
-El modelo de Simulink y los scripts se construyeron con Claude. Los prompts, los errores y sus soluciones están en la [documentación](Tren%20de%20nariz%20propuesta%20de%20simulaci%C3%B3n%20en%20Simulink.md).
+El modelo de Simulink, los scripts y los planos v3 se hicieron con Claude. También se usó para revisar la cinemática y las interferencias del ensamble. Los prompts de la simulación, los errores y sus soluciones están en la [documentación](Tren%20de%20nariz%20propuesta%20de%20simulaci%C3%B3n%20en%20Simulink.md).
