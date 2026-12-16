@@ -1,0 +1,5 @@
+# Temporales que MATLAB y Simulink vuelven a crear
+slprj/
+*.slxc
+*.autosave
+*.asv
